@@ -1,0 +1,12 @@
+{
+  "target": "8.8.8.8",
+  "protocol": "udp",
+  "port": 53,
+  "count": 3,
+  "interval": 1,
+  "sourceIpRange": "10.0.0.0/16",
+  "randomizeSource": true,
+  "sourcePort": 12345,
+  "verbose": true,
+  "description": "UDP scan with random source IPs from 10.0.0.0/16 range and fixed source port"
+}

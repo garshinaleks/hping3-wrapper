@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  hping3-wrapper:
+    build: .
+    container_name: hping3-wrapper
+    network_mode: host  # Используем сеть хоста для доступа к сетевым интерфейсам
+    privileged: true    # Требуется для работы с сетевыми пакетами
+    volumes:
+      - ./config:/app/config:ro  # Монтируем папку с конфигурациями
+      - ./logs:/app/logs         # Монтируем папку для логов
+    environment:
+      - JAVA_OPTS=-Xmx512m -Xms256m
+    restart: unless-stopped
+    # Примеры запуска:
+    # docker-compose run hping3-wrapper 192.168.1.1 syn -p 80 -c 5
+    # docker-compose run hping3-wrapper 8.8.8.8 icmp -c 4

@@ -1,0 +1,11 @@
+{
+  "targetNetwork": "10.0.0.0/16",
+  "protocol": "tcp",
+  "port": 22,
+  "count": 1,
+  "interval": 0.5,
+  "maxTargets": 50,
+  "verbose": true,
+  "ack": true,
+  "description": "TCP ACK scan of first 50 hosts in large 10.0.0.0/16 network"
+}

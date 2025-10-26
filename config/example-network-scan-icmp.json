@@ -1,0 +1,9 @@
+{
+  "targetNetwork": "192.168.0.0/24",
+  "protocol": "icmp",
+  "count": 1,
+  "interval": 1,
+  "maxTargets": 15,
+  "verbose": true,
+  "description": "ICMP ping scan of first 15 hosts in 192.168.0.0/24 network"
+}

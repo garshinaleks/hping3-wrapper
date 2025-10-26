@@ -1,0 +1,10 @@
+{
+  "target": "192.168.1.1",
+  "protocol": "tcp",
+  "port": 80,
+  "count": 5,
+  "interval": 1,
+  "verbose": true,
+  "syn": true,
+  "description": "TCP SYN scan example"
+}

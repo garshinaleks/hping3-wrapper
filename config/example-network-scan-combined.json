@@ -1,0 +1,13 @@
+{
+  "targetNetwork": "172.16.0.0/24",
+  "protocol": "tcp",
+  "port": 80,
+  "count": 2,
+  "interval": 1,
+  "maxTargets": 25,
+  "sourceIpRange": "192.168.0.0/24",
+  "randomizeSource": true,
+  "verbose": true,
+  "syn": true,
+  "description": "Combined scan: TCP SYN scan of 172.16.0.0/24 with random source IPs from 192.168.0.0/24"
+}

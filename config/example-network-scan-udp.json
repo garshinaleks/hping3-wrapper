@@ -1,0 +1,10 @@
+{
+  "targetNetwork": "192.168.1.0/24",
+  "protocol": "udp",
+  "port": 53,
+  "count": 1,
+  "interval": 1,
+  "maxTargets": 20,
+  "verbose": true,
+  "description": "UDP scan of first 20 hosts in 192.168.1.0/24 network for DNS service"
+}

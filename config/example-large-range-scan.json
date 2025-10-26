@@ -1,0 +1,13 @@
+{
+  "target": "192.168.1.100",
+  "protocol": "tcp",
+  "port": 22,
+  "count": 20,
+  "interval": 0.5,
+  "sourceIpRange": "172.16.0.0/12",
+  "randomizeSource": true,
+  "verbose": true,
+  "ack": true,
+  "ttl": "64",
+  "description": "TCP ACK scan with random source IPs from large 172.16.0.0/12 range (1M+ addresses)"
+}

@@ -1,0 +1,8 @@
+{
+  "target": "8.8.8.8",
+  "protocol": "icmp",
+  "count": 4,
+  "interval": 1,
+  "verbose": true,
+  "description": "ICMP ping example"
+}

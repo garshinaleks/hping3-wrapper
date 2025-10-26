@@ -1,0 +1,11 @@
+{
+  "targetNetwork": "2001:db8:1::/64",
+  "protocol": "tcp",
+  "port": 80,
+  "count": 1,
+  "interval": 2,
+  "maxTargets": 5,
+  "verbose": true,
+  "syn": true,
+  "description": "TCP SYN scan of first 5 hosts in IPv6 network 2001:db8:1::/64"
+}
